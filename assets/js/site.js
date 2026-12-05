@@ -3,7 +3,7 @@
   var form = document.querySelector('form.book');
   if (!form) return;
   var EMAIL = 'contact@vtc-liberty.fr';
-  var WA = '33695336920';
+  var WA = '33749164737';
 
   function compose() {
     var lines = [];
